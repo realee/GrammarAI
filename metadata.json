@@ -1,0 +1,5 @@
+{
+  "name": "GrammarGuide AI",
+  "description": "A comprehensive English grammar mastery platform. Features an interactive curriculum viewer based on your notes, an AI Tutor for practice, and a personalized learning roadmap generator powered by Gemini.",
+  "requestFramePermissions": []
+}
